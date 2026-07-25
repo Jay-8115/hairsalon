@@ -12,8 +12,7 @@ define('BASE_URL', 'http://localhost/hairsalon');
 // Mail configuration (Gmail SMTP)
 define('MAIL_HOST', 'smtp.gmail.com');
 define('MAIL_PORT', 587);
-define('MAIL_USER', 'umangnadiyapara@gmail.com');
-define('MAIL_PASS', 'kqyo tasi shju labn');
+
 define('MAIL_FROM_NAME', 'Salon App');
 define('ADMIN_EMAIL', 'admin@hairsalon.com'); // Super Admin email
 
